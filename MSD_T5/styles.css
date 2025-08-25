@@ -1,0 +1,46 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+nav {
+  background-color:rgba(14, 14, 102, 0.986);
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  height: 50px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 0 15px;
+  line-height: 50px;
+}
+nav a:hover {
+  background-color:rgb(119, 128, 0);
+}
+.search-container {
+  margin-left: auto;
+}
+.search-container input[type="text"] {
+  padding: 5px;
+  font-size: 16px;
+  border: none;
+  border-radius: 3px;
+}
+.search-container button {
+  padding: 5px 10px;
+  font-size: 16px;
+  border: none;
+  border-radius: 3px;
+  background-color: #4adb11;
+  color: white;
+  cursor: pointer;
+  margin-left: 5px;
+}
+.search-container button:hover {
+  background-color: #777;
+}
+img {
+  max-width: 10%; /* Ensures the image doesn't exceed the width of its container */
+  height: auto;    /* Automatically adjusts the height to maintain the aspect ratio */
+}
